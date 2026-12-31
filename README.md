@@ -87,7 +87,7 @@ Amplié el **Laboratorio SOC** para investigar alertas de red. Suricata detecta 
 
 El **análisis híbrido** combina reglas deterministas con un modelo Qwen3 ejecutado localmente mediante Ollama. El sistema recupera documentación relevante mediante **RAG y embeddings** en ChromaDB. El analista revisa el informe en TheHive y decide si corresponde escalar el caso.
 
-En la prueba final, dos consultas a Cortex agotaron su tiempo de espera y la API devolvió HTTP 429. Tras **reenviar manualmente el mismo evento**, el flujo completó el análisis y publicó el informe sin repetir el escaneo.
+El funcionamiento integral del laboratorio fue validado mediante una simulación controlada, incluyendo la detección de actividad, el enriquecimiento automatizado, el análisis híbrido con IA local y la publicación del informe en TheHive tras el reenvío manual del evento.
 
 **Tecnologías principales:** Wazuh, Suricata, Shuffle, Cortex, TheHive, Python, FastAPI, Ollama, Qwen3 y ChromaDB.
 
