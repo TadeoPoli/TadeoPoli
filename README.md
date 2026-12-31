@@ -3,7 +3,7 @@
 
 # Soy Tadeo 👋
 
-### Ciberseguridad | Blue Team | SOC | Red Team | Programación
+### Analista SOC Junior | Blue Team | Automatización e IA aplicada a la ciberseguridad
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Tadeo_Polischuk-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tadeo-polischuk-8b444b368/)
 
@@ -13,9 +13,9 @@
 
 ## 👨‍💻 Sobre mí
 
-Soy un apasionado de la ciberseguridad, orientado al análisis de seguridad y a las operaciones de un **SOC (Security Operations Center)**.
+Mi objetivo es trabajar como **Analista SOC Junior**. En mis laboratorios de Blue Team practico el monitoreo de eventos, la detección de amenazas y la investigación de incidentes.
 
-Desarrollo proyectos prácticos para fortalecer mis conocimientos en monitoreo de eventos, detección de amenazas, análisis de incidentes y seguridad defensiva.
+Combino la programación con la seguridad defensiva. En mi último laboratorio automaticé el enriquecimiento de alertas con **Shuffle (SOAR)** e integré un modelo de lenguaje local para apoyar el análisis. Implementé controles sobre las entradas y respuestas del modelo, auditoría de rechazos y mecanismos para evitar informes duplicados.
 
 También cuento con conocimientos de **Red Team y seguridad ofensiva**, incluyendo reconocimiento, análisis de vulnerabilidades, pruebas de penetración y simulación de ataques en entornos controlados. Estos conocimientos me permiten comprender las técnicas utilizadas por los atacantes y aplicarlas al desarrollo de estrategias de detección y defensa.
 
@@ -38,6 +38,14 @@ Además, poseo conocimientos de programación y desarrollo web, que complemento 
 [![Cortex](https://img.shields.io/badge/Cortex-455A64?style=for-the-badge)](https://github.com/TheHive-Project/Cortex)
 [![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)](https://www.wireshark.org/)
 [![Kali Purple](https://img.shields.io/badge/Kali_Purple-8755A5?style=for-the-badge&logo=kalilinux&logoColor=white)](https://www.kali.org/blog/kali-linux-2023-1-release/)
+
+### Automatización SOC e inteligencia artificial
+
+[![Shuffle](https://img.shields.io/badge/Shuffle_SOAR-DB5B23?style=for-the-badge)](https://github.com/Shuffle/Shuffle)
+[![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
+[![Ollama](https://img.shields.io/badge/Ollama-151515?style=for-the-badge&logo=ollama&logoColor=white)](https://github.com/ollama/ollama)
+[![ChromaDB](https://img.shields.io/badge/ChromaDB-5145A6?style=for-the-badge)](https://github.com/chroma-core/chroma)
+[![Docker](https://img.shields.io/badge/Docker-1672C4?style=for-the-badge&logo=docker&logoColor=white)](https://www.docker.com/)
 
 ### Red Team / Pentesting
 
@@ -62,6 +70,36 @@ Además, poseo conocimientos de programación y desarrollo web, que complemento 
 ---
 
 ## 🚀 Proyectos destacados
+
+### 🛡️ AI-Powered SOC Lab
+
+**Automatización del análisis de alertas con IA local y supervisión humana.**
+
+<div align="center">
+
+<a href="https://github.com/TadeoPoli/AI-Powered-SOC-Lab">
+  <img src="./assets/Laboratorio%20SOC%20con%20inteligencia%20artificial.png" alt="AI-Powered SOC Lab — detección y enriquecimiento en el SOC, análisis con IA local y revisión humana" width="850">
+</a>
+
+</div>
+
+Amplié el **Laboratorio SOC** para investigar alertas de red. Suricata detecta la actividad, Wazuh genera la alerta y Shuffle coordina el flujo de trabajo. Los conectores que desarrollé integran Cortex, TheHive y una **API en Python con FastAPI** para normalizar y enriquecer los eventos.
+
+El **análisis híbrido** combina reglas deterministas con un modelo Qwen3 ejecutado localmente mediante Ollama. El sistema recupera documentación relevante mediante **RAG y embeddings** en ChromaDB. El analista revisa el informe en TheHive y decide si corresponde escalar el caso.
+
+En la prueba final, dos consultas a Cortex agotaron su tiempo de espera y la API devolvió HTTP 429. Tras **reenviar manualmente el mismo evento**, el flujo completó el análisis y publicó el informe sin repetir el escaneo.
+
+**Tecnologías principales:** Wazuh, Suricata, Shuffle, Cortex, TheHive, Python, FastAPI, Ollama, Qwen3 y ChromaDB.
+
+<div align="center">
+  <a href="https://github.com/TadeoPoli/AI-Powered-SOC-Lab">
+    <img src="./assets/tarjeta-ai-soc.svg"
+         alt="Repositorio AI-Powered SOC Lab"
+         width="550">
+  </a>
+</div>
+
+---
 
 ### 🛡️ Laboratorio Active Directory — Security Monitoring & Threat Detection with Splunk
 
